@@ -78,3 +78,12 @@ pwsh -File test/helper-smoke.ps1
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Disclaimer
+
+This is an unofficial community plugin. It is not affiliated with, endorsed by, or sponsored by DeepSeek. “DeepSeek Harness” and “DSH” are used only to describe compatibility.
+
+## Acknowledgements
+
+- The DeepSeek Harness plugin documentation and public extension APIs.
+- `dsh-deep-ptc-mode` (MIT) for reference on desktop popup interaction conventions. No code from that project is bundled here; Deep PTC sessions are excluded by preset ID.
