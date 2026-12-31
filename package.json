@@ -1,0 +1,53 @@
+{
+  "name": "dsh-run-notifier",
+  "version": "1.0.0",
+  "description": "Bottom-right desktop notices for finished turns and pending confirmations in DSH modes that do not already provide them.",
+  "type": "module",
+  "license": "MIT",
+  "author": "dsh-run-notifier contributors",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop-notifications",
+    "productivity"
+  ],
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "lib",
+    "client.js",
+    "popup.ps1",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/core.test.mjs && node test/popup.test.mjs && node test/host.test.mjs && node test/client-static.test.mjs"
+  }
+}

@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-run-notifier
+      name: dsh-run-notifier
+      config:
+        enabled: true
+        onCompleted: true
+        onError: true
+        onWaiting: true
+        popupPolicy: always
+        durationMs: 8000
+        exemptPresets: []

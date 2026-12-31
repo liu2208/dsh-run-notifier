@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Run notifier",
+    "description": "Shows bottom-right notices when a DSH session finishes a turn or waits for confirmation. Open Run notifier in the left sidebar to choose triggers and popup behavior and to review recent notices. Deep PTC is excluded because it already has its own popups. Windows Desktop shows a system-level bottom-right window; web and other platforms fall back to an in-page notice. Clicking a notice only opens the session; it never approves or answers in place."
+  }
+}
